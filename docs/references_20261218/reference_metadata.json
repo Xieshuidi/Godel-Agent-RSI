@@ -1,0 +1,293 @@
+[
+  {
+    "label": "Godel Agent",
+    "source": "https://aclanthology.org/2025.acl-long.1354/",
+    "verified_at": "2026-12-18T05:19:51.499294+00:00",
+    "fields": {
+      "citation_title": [
+        "Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement"
+      ],
+      "citation_author": [
+        "Xunjian Yin",
+        "Xinyi Wang",
+        "Liangming Pan",
+        "Li Lin",
+        "Xiaojun Wan",
+        "William Yang Wang"
+      ],
+      "citation_conference_title": [
+        "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+      ],
+      "citation_publication_date": [
+        "2025/7"
+      ],
+      "citation_pdf_url": [
+        "https://aclanthology.org/2025.acl-long.1354.pdf"
+      ],
+      "citation_firstpage": [
+        "27890"
+      ],
+      "citation_lastpage": [
+        "27913"
+      ],
+      "citation_doi": [
+        "10.18653/v1/2025.acl-long.1354"
+      ]
+    },
+    "source_sha256": "ff4eaafe7b78f9c654ae65223b433eb26b2f1941d3652ddc1cfdfe34f908d154",
+    "verified": true,
+    "fetch_method": "system_curl"
+  },
+  {
+    "label": "MGSM",
+    "source": "https://arxiv.org/abs/2210.03057",
+    "verified_at": "2026-12-18T05:19:54.197258+00:00",
+    "fields": {
+      "citation_title": [
+        "Language Models are Multilingual Chain-of-Thought Reasoners"
+      ],
+      "citation_author": [
+        "Shi, Freda",
+        "Suzgun, Mirac",
+        "Freitag, Markus",
+        "Wang, Xuezhi",
+        "Srivats, Suraj",
+        "Vosoughi, Soroush",
+        "Chung, Hyung Won",
+        "Tay, Yi",
+        "Ruder, Sebastian",
+        "Zhou, Denny",
+        "Das, Dipanjan",
+        "Wei, Jason"
+      ],
+      "citation_date": [
+        "2022/10/06"
+      ],
+      "citation_online_date": [
+        "2022/10/06"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2210.03057"
+      ],
+      "citation_arxiv_id": [
+        "2210.03057"
+      ],
+      "citation_abstract": [
+        "We evaluate the reasoning abilities of large language models in multilingual settings. We introduce the Multilingual Grade School Math (MGSM) benchmark, by manually translating 250 grade-school math problems from the GSM8K dataset (Cobbe et al., 2021) into ten typologically diverse languages. We find that the ability to solve MGSM problems via chain-of-thought prompting emerges with increasing model scale, and that models have strikingly strong multilingual reasoning abilities, even in underrepresented languages such as Bengali and Swahili. Finally, we show that the multilingual reasoning abilities of language models extend to other tasks such as commonsense reasoning and word-in-context semantic judgment. The MGSM benchmark is publicly available at https://github.com/google-research/url-nlp."
+      ]
+    },
+    "source_sha256": "dae0738a1f3d77cbeaa33402aa93c10dbd273a480b2c689c341a2f0e6cd3c335",
+    "verified": true,
+    "fetch_method": "system_curl"
+  },
+  {
+    "label": "Darwin Godel Machine",
+    "source": "https://arxiv.org/abs/2505.22954",
+    "verified_at": "2026-12-18T05:19:54.523690+00:00",
+    "fields": {
+      "citation_title": [
+        "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents"
+      ],
+      "citation_author": [
+        "Zhang, Jenny",
+        "Hu, Shengran",
+        "Lu, Cong",
+        "Lange, Robert",
+        "Clune, Jeff"
+      ],
+      "citation_date": [
+        "2025/05/29"
+      ],
+      "citation_online_date": [
+        "2026/03/12"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2505.22954"
+      ],
+      "citation_arxiv_id": [
+        "2505.22954"
+      ],
+      "citation_abstract": [
+        "Today's AI systems have human-designed, fixed architectures and cannot autonomously and continuously improve themselves. The advance of AI could itself be automated. If done safely, that would accelerate AI development and allow us to reap its benefits much sooner. Meta-learning can automate the discovery of novel algorithms, but is limited by first-order improvements and the human design of a suitable search space. The G\\\"odel machine proposed a theoretical alternative: a self-improving AI that repeatedly modifies itself in a provably beneficial manner. Unfortunately, proving that most changes are net beneficial is impossible in practice. We introduce the Darwin G\\\"odel Machine (DGM), a self-improving system that iteratively modifies its own code (thereby also improving its ability to modify its own codebase) and empirically validates each change using coding benchmarks. Inspired by Darwinian evolution and open-endedness research, the DGM maintains an archive of generated coding agents. It grows the archive by sampling an agent from it and using a foundation model to create a new, interesting, version of the sampled agent. This open-ended exploration forms a growing tree of diverse, high-quality agents and allows the parallel exploration of many different paths through the search space. Empirically, the DGM automatically improves its coding capabilities (e.g., better code editing tools, long-context window management, peer-review mechanisms), increasing performance on SWE-bench from 20.0% to 50.0%, and on Polyglot from 14.2% to 30.7%. Furthermore, the DGM significantly outperforms baselines without self-improvement or open-ended exploration. All experiments were done with safety precautions (e.g., sandboxing, human oversight). The DGM is a significant step toward self-improving AI, capable of gathering its own stepping stones along paths that unfold into endless innovation."
+      ]
+    },
+    "source_sha256": "30ff41b60abf5df7cdd7af79d2b22eb92a2777afedb85dd297874327961f4649",
+    "verified": true,
+    "fetch_method": "system_curl"
+  },
+  {
+    "label": "STOP",
+    "source": "https://arxiv.org/abs/2310.02304",
+    "verified_at": "2026-12-18T05:19:54.864969+00:00",
+    "fields": {
+      "citation_title": [
+        "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation"
+      ],
+      "citation_author": [
+        "Zelikman, Eric",
+        "Lorch, Eliana",
+        "Mackey, Lester",
+        "Kalai, Adam Tauman"
+      ],
+      "citation_date": [
+        "2023/10/03"
+      ],
+      "citation_online_date": [
+        "2024/08/16"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2310.02304"
+      ],
+      "citation_arxiv_id": [
+        "2310.02304"
+      ],
+      "citation_abstract": [
+        "Several recent advances in AI systems solve problems by providing a \"scaffolding\" program that structures multiple calls to language models (LMs) to generate better outputs. A scaffolding program is written in a programming language such as Python. In this work, we use a language-model-infused scaffolding program to improve itself. We start with a seed \"improver\" that improves an input program according to a given utility function by querying an LM several times and returning the best solution. We then run this seed improver to improve itself. Across a small set of downstream tasks, the resulting improved improver generates programs with significantly better performance than its seed improver. A variety of self-improvement strategies are proposed by the language model, including beam search, genetic algorithms, and simulated annealing. Since the language models themselves are not altered, this is not full recursive self-improvement. Nonetheless, it demonstrates that a modern language model, GPT-4 in our experiments, is capable of writing code that can call itself to improve itself. We consider concerns around the development of self-improving technologies and evaluate the frequency with which the generated code bypasses a sandbox."
+      ]
+    },
+    "source_sha256": "4b258538b51d44408a3fec873d1f4a82370974e2d91e00ebb115c3466eb4a033",
+    "verified": true,
+    "fetch_method": "system_curl"
+  },
+  {
+    "label": "Promptbreeder",
+    "source": "https://arxiv.org/abs/2309.16797",
+    "verified_at": "2026-12-18T05:19:55.182171+00:00",
+    "fields": {
+      "citation_title": [
+        "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution"
+      ],
+      "citation_author": [
+        "Fernando, Chrisantha",
+        "Banarse, Dylan",
+        "Michalewski, Henryk",
+        "Osindero, Simon",
+        "Rocktäschel, Tim"
+      ],
+      "citation_date": [
+        "2023/09/28"
+      ],
+      "citation_online_date": [
+        "2023/09/28"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2309.16797"
+      ],
+      "citation_arxiv_id": [
+        "2309.16797"
+      ],
+      "citation_abstract": [
+        "Popular prompt strategies like Chain-of-Thought Prompting can dramatically improve the reasoning abilities of Large Language Models (LLMs) in various domains. However, such hand-crafted prompt-strategies are often sub-optimal. In this paper, we present Promptbreeder, a general-purpose self-referential self-improvement mechanism that evolves and adapts prompts for a given domain. Driven by an LLM, Promptbreeder mutates a population of task-prompts, and subsequently evaluates them for fitness on a training set. Crucially, the mutation of these task-prompts is governed by mutation-prompts that the LLM generates and improves throughout evolution in a self-referential way. That is, Promptbreeder is not just improving task-prompts, but it is also improving the mutationprompts that improve these task-prompts. Promptbreeder outperforms state-of-the-art prompt strategies such as Chain-of-Thought and Plan-and-Solve Prompting on commonly used arithmetic and commonsense reasoning benchmarks. Furthermore, Promptbreeder is able to evolve intricate task-prompts for the challenging problem of hate speech classification."
+      ]
+    },
+    "source_sha256": "2565ff54a99c8f03fda2ef34a2d680b0b40e09677302cc58e7d29c827fc1f8d0",
+    "verified": true,
+    "fetch_method": "system_curl"
+  },
+  {
+    "label": "Reflexion",
+    "source": "https://arxiv.org/abs/2303.11366",
+    "verified_at": "2026-12-18T05:19:55.519221+00:00",
+    "fields": {
+      "citation_title": [
+        "Reflexion: Language Agents with Verbal Reinforcement Learning"
+      ],
+      "citation_author": [
+        "Shinn, Noah",
+        "Cassano, Federico",
+        "Berman, Edward",
+        "Gopinath, Ashwin",
+        "Narasimhan, Karthik",
+        "Yao, Shunyu"
+      ],
+      "citation_date": [
+        "2023/03/20"
+      ],
+      "citation_online_date": [
+        "2023/10/10"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2303.11366"
+      ],
+      "citation_arxiv_id": [
+        "2303.11366"
+      ],
+      "citation_abstract": [
+        "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). For example, Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance."
+      ]
+    },
+    "source_sha256": "b218d29df0a0b750337cbaddef0568f0c9fc209590e8a2e9bbf92b7269a27059",
+    "verified": true,
+    "fetch_method": "system_curl"
+  },
+  {
+    "label": "TextGrad",
+    "source": "https://arxiv.org/abs/2406.07496",
+    "verified_at": "2026-12-18T05:19:55.822988+00:00",
+    "fields": {
+      "citation_title": [
+        "TextGrad: Automatic \"Differentiation\" via Text"
+      ],
+      "citation_author": [
+        "Yuksekgonul, Mert",
+        "Bianchi, Federico",
+        "Boen, Joseph",
+        "Liu, Sheng",
+        "Huang, Zhi",
+        "Guestrin, Carlos",
+        "Zou, James"
+      ],
+      "citation_date": [
+        "2024/06/11"
+      ],
+      "citation_online_date": [
+        "2024/06/11"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2406.07496"
+      ],
+      "citation_arxiv_id": [
+        "2406.07496"
+      ],
+      "citation_abstract": [
+        "AI is undergoing a paradigm shift, with breakthroughs achieved by systems orchestrating multiple large language models (LLMs) and other complex components. As a result, developing principled and automated optimization methods for compound AI systems is one of the most important new challenges. Neural networks faced a similar challenge in its early days until backpropagation and automatic differentiation transformed the field by making optimization turn-key. Inspired by this, we introduce TextGrad, a powerful framework performing automatic ``differentiation'' via text. TextGrad backpropagates textual feedback provided by LLMs to improve individual components of a compound AI system. In our framework, LLMs provide rich, general, natural language suggestions to optimize variables in computation graphs, ranging from code snippets to molecular structures. TextGrad follows PyTorch's syntax and abstraction and is flexible and easy-to-use. It works out-of-the-box for a variety of tasks, where the users only provide the objective function without tuning components or prompts of the framework. We showcase TextGrad's effectiveness and generality across a diverse range of applications, from question answering and molecule optimization to radiotherapy treatment planning. Without modifying the framework, TextGrad improves the zero-shot accuracy of GPT-4o in Google-Proof Question Answering from $51\\%$ to $55\\%$, yields $20\\%$ relative performance gain in optimizing LeetCode-Hard coding problem solutions, improves prompts for reasoning, designs new druglike small molecules with desirable in silico binding, and designs radiation oncology treatment plans with high specificity. TextGrad lays a foundation to accelerate the development of the next-generation of AI systems."
+      ]
+    },
+    "source_sha256": "a29ea7ec5628f3ce2c5e02094fcddac8400ec654f3210111db08509216ba35a7",
+    "verified": true,
+    "fetch_method": "system_curl"
+  },
+  {
+    "label": "ADAS",
+    "source": "https://arxiv.org/abs/2408.08435",
+    "verified_at": "2026-12-18T05:19:56.140129+00:00",
+    "fields": {
+      "citation_title": [
+        "Automated Design of Agentic Systems"
+      ],
+      "citation_author": [
+        "Hu, Shengran",
+        "Lu, Cong",
+        "Clune, Jeff"
+      ],
+      "citation_date": [
+        "2024/08/15"
+      ],
+      "citation_online_date": [
+        "2025/03/02"
+      ],
+      "citation_pdf_url": [
+        "https://arxiv.org/pdf/2408.08435"
+      ],
+      "citation_arxiv_id": [
+        "2408.08435"
+      ],
+      "citation_abstract": [
+        "Researchers are investing substantial effort in developing powerful general-purpose agents, wherein Foundation Models are used as modules within agentic systems (e.g. Chain-of-Thought, Self-Reflection, Toolformer). However, the history of machine learning teaches us that hand-designed solutions are eventually replaced by learned solutions. We describe a newly forming research area, Automated Design of Agentic Systems (ADAS), which aims to automatically create powerful agentic system designs, including inventing novel building blocks and/or combining them in new ways. We further demonstrate that there is an unexplored yet promising approach within ADAS where agents can be defined in code and new agents can be automatically discovered by a meta agent programming ever better ones in code. Given that programming languages are Turing Complete, this approach theoretically enables the learning of any possible agentic system: including novel prompts, tool use, workflows, and combinations thereof. We present a simple yet effective algorithm named Meta Agent Search to demonstrate this idea, where a meta agent iteratively programs interesting new agents based on an ever-growing archive of previous discoveries. Through extensive experiments across multiple domains including coding, science, and math, we show that our algorithm can progressively invent agents with novel designs that greatly outperform state-of-the-art hand-designed agents. Importantly, we consistently observe the surprising result that agents invented by Meta Agent Search maintain superior performance even when transferred across domains and models, demonstrating their robustness and generality. Provided we develop it safely, our work illustrates the potential of an exciting new research direction toward automatically designing ever-more powerful agentic systems to benefit humanity."
+      ]
+    },
+    "source_sha256": "74c87970f95e378c2b23acd93a92571c4f779139e58ebec187a4431624010fa3",
+    "verified": true,
+    "fetch_method": "system_curl"
+  }
+]

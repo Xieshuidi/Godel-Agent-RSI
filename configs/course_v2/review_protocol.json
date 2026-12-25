@@ -1,0 +1,32 @@
+{
+  "study_id": "course_v2",
+  "parent_manifest_sha256": "98c3ce022d35a132c71a12baf82c7f2a2981a0c42a181f2d4e149308aa520982",
+  "v1_manifest_sha256": "eb2b341f70131cdcfcb62707fde10970f6f78868885cf948b0704874b163f78c",
+  "random_seed": 20261219,
+  "excluded_prior_groups": [
+    1, 10, 15, 25, 31, 37, 40, 42, 43, 45, 49, 51, 58, 60, 61, 63,
+    69, 79, 80, 88, 90, 94, 99, 100, 102, 107, 116, 117, 129, 139,
+    140, 154, 157, 165, 169, 174, 178, 181, 186, 200, 203, 210, 211,
+    231, 249
+  ],
+  "order": "Sort remaining zero-based IDs by SHA256 of UTF-8 seed:ID with unpadded decimal integers",
+  "review": "Offline multilingual screening before any course_v2 model call. Compare all 11 translations with English for quantities, relationships, units, requested value and shared integer label. This is AI-assisted screening, not expert native-speaker certification.",
+  "selection": "Review the deterministic prefix. The first five accepted groups are validation and the next five accepted groups are held out. Rejected groups remain excluded. No selection uses Solver output.",
+  "decisions": [
+    [18, false, "Japanese asks for number of eggs rather than dozens, conflicting with the shared label 7."],
+    [242, true, "Quantities, remaining correspondents, writing rate and requested weekly hours agree across languages."],
+    [218, true, "Age relationships, current age, future offset and average-age request agree across languages."],
+    [228, false, "Thai says the mother can place more than half as many pieces, conflicting with the English and shared label."],
+    [168, true, "Money relation, dollar amount and requested value agree; a name spelling typo is harmless."],
+    [5, true, "Pair pricing, 16 glasses and total-cost request agree across languages."],
+    [225, true, "Bus outbound, car return, six days and half-time relation agree across languages."],
+    [123, true, "Two running rates, durations and total-distance request agree across languages."],
+    [162, true, "Fixed 20 percent of original price every two months and 36-month horizon agree across languages."],
+    [28, true, "60-mile total, first stop at 20, second stop 15 before finish and intervening distance agree."],
+    [3, true, "Three sprints, three sessions per week and 60 meters per sprint agree."],
+    [196, true, "200 pounds, 40 restaurants, two pounds each and unused amount agree."],
+    [128, false, "Not used after ten accepted groups; retained as an auditable reviewed prefix entry."],
+    [96, false, "Not used after ten accepted groups; retained as an auditable reviewed prefix entry."]
+  ],
+  "scope": "Prospective course subset only. All known local historical and course_v1 groups are excluded. Unrecorded historical access and model pretraining contamination remain unknown."
+}

@@ -1,0 +1,11 @@
+{
+  "study_id": "course_v1",
+  "parent_manifest_sha256": "98c3ce022d35a132c71a12baf82c7f2a2981a0c42a181f2d4e149308aa520982",
+  "random_seed": 20261218,
+  "excluded_prior_groups": [1,15,40,43,49,51,58,69,80,94,116,139,165,169,178,186,210,211,249],
+  "order": "Sort remaining zero-based IDs by SHA256 of UTF-8 seed:ID with unpadded decimal integers",
+  "selection": "Review in order until ten groups pass. First five passing groups validation, next five held out. Keep all eleven languages in source order. No replacement after freeze.",
+  "review": "Codex offline multilingual screening, not expert translation certification. Compare each translation with English for quantities, relationships, units, currency, time and requested value. Check shared label against arithmetic. No experimental Agent or Solver output.",
+  "exclude": "Reject entire group for any unresolved material ambiguity, inconsistent cross-language meaning, mixed units without conversion, label conflict or duplicate problem. Preserve text and labels. Names, coherent localization, formatting and harmless stylistic differences allowed.",
+  "scope": "Prospective course subset only. All known exposures excluded. Unrecorded historical access and pretraining contamination unknown."
+}

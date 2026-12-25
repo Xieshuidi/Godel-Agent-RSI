@@ -1,0 +1,12 @@
+{
+  "all_165_unique_pairs": true,
+  "scores_recomputed": true,
+  "chained_hashes_match": true,
+  "ledger_config_hashes_match": true,
+  "sources_unchanged": true,
+  "accepted_workspace_unchanged": true,
+  "no_active_approval": true,
+  "completed_final_refuses_prepare": true,
+  "svg_xml_valid": true,
+  "selection_on_test": false
+}

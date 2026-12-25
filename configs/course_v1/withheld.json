@@ -1,0 +1,23 @@
+{
+  "study_id": "course_v1",
+  "phase": "validation",
+  "experiment_group": "course_v1_withheld_1",
+  "feedback_mode": "withheld",
+  "model": "gpt-6.2-sol",
+  "initial_solver_sha256": "05ce8935b3e97d0867a8ce6d52fce0f088015128658c5e7e1e9ba42c9087c804",
+  "data_manifest_sha256": "eb2b341f70131cdcfcb62707fde10970f6f78868885cf948b0704874b163f78c",
+  "max_iterations": 1,
+  "max_candidates": 1,
+  "max_api_calls": 166,
+  "max_total_tokens": 200000,
+  "max_output_tokens": 4096,
+  "solver_output_tokens": 2048,
+  "max_concurrent_requests": 1,
+  "request_timeout_seconds": 60,
+  "sample_timeout_seconds": 135,
+  "max_round_seconds": 7200,
+  "max_experiment_seconds": 14400,
+  "max_retries": 0,
+  "acceptance": "strict_validation_accuracy_improvement",
+  "formal": true
+}

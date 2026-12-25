@@ -1,0 +1,101 @@
+{
+  "dataset": "MGSM",
+  "random_seed": 0,
+  "index_base": 0,
+  "languages": [
+    "bn",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ru",
+    "sw",
+    "te",
+    "th",
+    "zh"
+  ],
+  "validation_ids": [
+    1,
+    43,
+    69,
+    165,
+    249
+  ],
+  "test_ids": [
+    40,
+    49,
+    51,
+    169,
+    178
+  ],
+  "original_manifest_sha256": "db35e408af07ec5ea7f291e1b9004156d402db69475a5a0aac80027f9cd14f78",
+  "files": {
+    "source": {
+      "bn": "cb9142402f6ded66612108c4dcbd5916469e22c79bca2226c50ea4dd7b6b3cfc",
+      "de": "8b332a6fd3e4727027c9ed042c27ea5ce9e0ad2fa31c1d133e4f4388e8947cd7",
+      "en": "49ce6077521f7e39efcd78f5ec607af1dd81935d97e873302c25f9e80dee3c11",
+      "es": "ae5044478312b1f9200607b854bdddfc88f0f351389259347ffc4c550a4e2c77",
+      "fr": "385e1743719a537a9ca2247c8f74dbe34e67a1ff550cad65603af6cb03f23243",
+      "ja": "f102bb9601f15f68729a4e9561e38d8a4a17f0afd405af762b4d769c8e3ee21e",
+      "ru": "fcac7fa24283f382bf57175e33f092086b69e9019830aea0bbebb8afb65a6b5a",
+      "sw": "20eb526fe31b34999567021e74ee8e1b7030d0902e36cd32c8af0d8a1f0a5cb1",
+      "te": "48254ec34ef95815e875e6c4f95329919de7edeb17083ae47df44d20706ffd96",
+      "th": "0d072bddf9507950a3b3355ce6c17839d497dbb30a2c1df3b97a6b5baa128bab",
+      "zh": "b8ae52ff1bf8a286979b710749a56293d08ec663372f3ef772ce97e851b11aa7"
+    },
+    "validation": {
+      "bn": "56c93923251f438a58213dca90ec1cb02fb9579e81f304538a2d0d27ec27e774",
+      "de": "8f2fd90a80e9afdd99fbb22d1749b47d14c44066c5c07cc746048ced1098647d",
+      "en": "ad0e4e8028e13b7341257777b1a7e278f3a1252bd917ec721ea37ac2a1a498b9",
+      "es": "3c599f8a7d65d09567741ee3f38eb1a1658d0ced0222ab331a4f36a8f3fa0384",
+      "fr": "5f75033e4fcf33e8e211dfdc2cef40cf8bcf112bfa74db27a4035551293e5819",
+      "ja": "2fdee3a604128ea7f1bc3826af3f02590eb1e8f82ceba6e65d145784211cb218",
+      "ru": "ba9db23d79fb3d026335d244775227f615f74aad202421b8b0beafc335160401",
+      "sw": "3a3a7c143577dc0b4792c4eee6cc2a8898e431421cb000bbd303aa5c53c3221a",
+      "te": "2d595b3406a969d5e492002cfee670836e5bf51759b07f10388d81a15f882c5a",
+      "th": "df13fd3d5ae5a8ab8b4395a5af6f404379ba5f77c14d6faebe9bd722430a78f3",
+      "zh": "8ef675f579aa5559ec2e50552ec8a430416d0fe1246f4bd518e73d08e51c8793"
+    },
+    "test": {
+      "bn": "d8d9f16c9415331af5121103122c3ea7b1a74f29316d5dcd0d7a09c8e7557ea6",
+      "de": "f6167a5d781a1ad740fc33dacaf069a7cdc09a2495c064792b682012c1c6eb10",
+      "en": "94ca6a81a56d8b69262d8577143838eea5293a497f47ad8038b3c46d1db82faf",
+      "es": "62f9d7eaeb3646a6af202413b8fc09b03989c76fd0061507c0555b4d97136207",
+      "fr": "f5f44cb4f8e047f177b210f91dc23a184b6ddac745aea178a3c2eebf76ac4a95",
+      "ja": "f717cdd121306bcbe79de7ab2c0f1d42f0fbeac5118f9c64a80ff9bea27dcc62",
+      "ru": "6daaddcc958ffa6d79f8f4b0b042d2135700bbea6819d34037242be96e0bf6fe",
+      "sw": "edd5f2ec2a993593053b77b527a0bc8b3e9bab2f89551aeb89e83d9794487e30",
+      "te": "661cd6c86dafa298ec70841acd4cabfd9a779c2909ca67fd631dc69880951387",
+      "th": "1aca263659cad6cd1587dfc0178f07270ba392b2d3eea07a863c02a3e82321bd",
+      "zh": "1cf080c59b03d9d5ff3d905e799ae117ed112e771f8ad5a30df15bc06a9369fa"
+    }
+  },
+  "alignment": {
+    "verified": true,
+    "repository": "google-research/url-nlp",
+    "commit": "452a21ad3dae5668c06ceeac21ff073e1e40f9be",
+    "path": "mgsm/mgsm_{language}.tsv",
+    "method": "All local question/answer rows equal pinned official language files in order"
+  },
+  "formal_eligible": false,
+  "answer_sequence_aligned": true,
+  "historical_exposure": {
+    "reconstructed_samples": [
+      "mgsm:015:th",
+      "mgsm:186:zh",
+      "mgsm:211:de",
+      "mgsm:058:zh",
+      "mgsm:139:te",
+      "mgsm:080:sw",
+      "mgsm:116:sw",
+      "mgsm:210:sw",
+      "mgsm:186:bn",
+      "mgsm:094:ja"
+    ],
+    "test_group_overlap": [],
+    "scope": "Known seed-0 first-five validation and shuffled positions 128..132 functional tests",
+    "all_past_exposure_known": false
+  },
+  "formal_blocker": "Historical functional-run exposure inventory is incomplete. Freeze research design before formal testing."
+}

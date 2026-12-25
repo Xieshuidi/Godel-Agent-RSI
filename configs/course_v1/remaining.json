@@ -1,0 +1,39 @@
+{
+  "study_id": "course_v1",
+  "phase": "final_remaining",
+  "experiment_group": "course_v1_final",
+  "feedback_mode": "full",
+  "model": "gpt-6.2-sol",
+  "initial_solver_sha256": "05ce8935b3e97d0867a8ce6d52fce0f088015128658c5e7e1e9ba42c9087c804",
+  "data_manifest_sha256": "eb2b341f70131cdcfcb62707fde10970f6f78868885cf948b0704874b163f78c",
+  "max_iterations": 0,
+  "max_candidates": 0,
+  "max_api_calls": 32,
+  "max_total_tokens": 60000,
+  "max_output_tokens": 2048,
+  "solver_output_tokens": 2048,
+  "max_concurrent_requests": 1,
+  "request_timeout_seconds": 60,
+  "sample_timeout_seconds": 135,
+  "max_round_seconds": 2400,
+  "max_experiment_seconds": 2400,
+  "max_retries": 0,
+  "acceptance": "strict_validation_accuracy_improvement",
+  "formal": true,
+  "freeze_sha256": "b96c59e4eb1fb4260b470cdc7f8fc0b7a57c3e8c4e9cf7033aa8e9045ef18809",
+  "origin": "final_97fbddac5c534e5faa6713790a9a1d70",
+  "hashes": {
+    "frozen.json": "b96c59e4eb1fb4260b470cdc7f8fc0b7a57c3e8c4e9cf7033aa8e9045ef18809",
+    "events.jsonl": "e64018f5968e4242e6fd7ae4922e07e20b1082795b839326b383068e39e4e264",
+    "proxy_budget.sqlite": "dab0c09924130ff2d7cef3df10106383c420d0987fbab5a7f5bb6793108bd655",
+    "version_000.json": "8fb32ba41e4a8d85accf2877c97458870c537aa326b9974b612b47a5c5776766",
+    "version_001.json": "f24a9ffa7ae9691a8d803052eed927a6afe928b8afe0b0bde4cc86ab40265d84"
+  },
+  "version_index": 2,
+  "start_index": 39,
+  "previous": "course_v1_final_tail",
+  "previous_hashes": {
+    "events.jsonl": "3ad301221a1f66379124eb6db2bbee457e8fda5686a90496db7ab7e9acca35c5",
+    "proxy_budget.sqlite": "8ecf2e76808f2458c19da943a1b0fa029e7adc9d63cac0fa4fd52bef79d626b2"
+  }
+}

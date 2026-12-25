@@ -1,0 +1,20 @@
+{
+  "experiment_group": "rsi1_validation_55_not_yet_formal",
+  "model": "gpt-6.2-sol",
+  "initial_solver_sha256": "05ce8935b3e97d0867a8ce6d52fce0f088015128658c5e7e1e9ba42c9087c804",
+  "data_manifest_sha256": "98c3ce022d35a132c71a12baf82c7f2a2981a0c42a181f2d4e149308aa520982",
+  "max_iterations": 1,
+  "max_candidates": 1,
+  "max_api_calls": 111,
+  "max_total_tokens": 6000000,
+  "max_output_tokens": 2048,
+  "solver_output_tokens": 2048,
+  "max_concurrent_requests": 1,
+  "request_timeout_seconds": 60,
+  "sample_timeout_seconds": 90,
+  "max_round_seconds": 7200,
+  "max_experiment_seconds": 10800,
+  "max_retries": 0,
+  "acceptance": "strict_validation_accuracy_improvement",
+  "formal": false
+}

@@ -1,0 +1,30 @@
+.git
+.idea
+__pycache__
+*.pyc
+*.bak
+*.env
+key.env
+results/
+figures/
+.ipynb_checkpoints
+# Exclude original datasets
+datasets/
+
+# Exclude credentials at every directory level
+**/*.env
+**/key.env
+
+# Exclude backup files and caches
+**/*.bak
+**/__pycache__/
+
+# Exclude host-side experiment scripts
+split_mgsm.py
+test_proxy.py
+backups/
+docs/
+experiment_workspace/
+tests/
+work/
+configs/budget.approved.json

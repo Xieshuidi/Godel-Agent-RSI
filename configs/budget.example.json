@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "approval_id": "REPLACE_ONLY_AFTER_CURRENT_USER_APPROVAL",
+  "protocol_sha256": "SHA256_OF_FROZEN_EXPERIMENT_CONFIG",
+  "max_api_calls": 20,
+  "max_total_tokens": 600000,
+  "max_output_tokens": 4096,
+  "max_concurrent_requests": 1,
+  "request_timeout_seconds": 60,
+  "max_experiment_seconds": 1800
+}

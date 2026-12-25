@@ -1,0 +1,208 @@
+{
+  "study_id": "course_v2",
+  "dataset": "MGSM course research subset",
+  "index_base": 0,
+  "random_seed": 20261219,
+  "languages": [
+    "bn",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ru",
+    "sw",
+    "te",
+    "th",
+    "zh"
+  ],
+  "validation_ids": [
+    242,
+    218,
+    168,
+    5,
+    225
+  ],
+  "test_ids": [
+    123,
+    162,
+    28,
+    3,
+    196
+  ],
+  "excluded_prior_groups": [
+    1,
+    10,
+    15,
+    25,
+    31,
+    37,
+    40,
+    42,
+    43,
+    45,
+    49,
+    51,
+    58,
+    60,
+    61,
+    63,
+    69,
+    79,
+    80,
+    88,
+    90,
+    94,
+    99,
+    100,
+    102,
+    107,
+    116,
+    117,
+    129,
+    139,
+    140,
+    154,
+    157,
+    165,
+    169,
+    174,
+    178,
+    181,
+    186,
+    200,
+    203,
+    210,
+    211,
+    231,
+    249
+  ],
+  "review_protocol_sha256": "accc1688938e4426083c925bd19421a602bc799595b11190eac6dd048b9603d4",
+  "review_sha256": "5c2f4a573066725ba8e06eac68a739fb49a58fbd9456c9913f0ad85efa9525b7",
+  "parent_manifest_sha256": "98c3ce022d35a132c71a12baf82c7f2a2981a0c42a181f2d4e149308aa520982",
+  "course_v1_manifest_sha256": "eb2b341f70131cdcfcb62707fde10970f6f78868885cf948b0704874b163f78c",
+  "alignment": {
+    "verified": true,
+    "repository": "google-research/url-nlp",
+    "commit": "452a21ad3dae5668c06ceeac21ff073e1e40f9be",
+    "path": "mgsm/mgsm_{language}.tsv",
+    "method": "All local question/answer rows equal pinned official language files in order"
+  },
+  "files": {
+    "source": {
+      "bn": "cb9142402f6ded66612108c4dcbd5916469e22c79bca2226c50ea4dd7b6b3cfc",
+      "de": "8b332a6fd3e4727027c9ed042c27ea5ce9e0ad2fa31c1d133e4f4388e8947cd7",
+      "en": "49ce6077521f7e39efcd78f5ec607af1dd81935d97e873302c25f9e80dee3c11",
+      "es": "ae5044478312b1f9200607b854bdddfc88f0f351389259347ffc4c550a4e2c77",
+      "fr": "385e1743719a537a9ca2247c8f74dbe34e67a1ff550cad65603af6cb03f23243",
+      "ja": "f102bb9601f15f68729a4e9561e38d8a4a17f0afd405af762b4d769c8e3ee21e",
+      "ru": "fcac7fa24283f382bf57175e33f092086b69e9019830aea0bbebb8afb65a6b5a",
+      "sw": "20eb526fe31b34999567021e74ee8e1b7030d0902e36cd32c8af0d8a1f0a5cb1",
+      "te": "48254ec34ef95815e875e6c4f95329919de7edeb17083ae47df44d20706ffd96",
+      "th": "0d072bddf9507950a3b3355ce6c17839d497dbb30a2c1df3b97a6b5baa128bab",
+      "zh": "b8ae52ff1bf8a286979b710749a56293d08ec663372f3ef772ce97e851b11aa7"
+    },
+    "validation": {
+      "bn": "08aab2d9e8e5c6d2d47c223113c95be21f7524d600f2195071772b806e69ac6d",
+      "de": "30bb5c8aeed1bf9fd0dd1cc44be84b4298cad6a141616caaa7d4187d514b7da9",
+      "en": "aa7aeacec8d5a411a07f5ce4c80a760e6d18e3e56834d4ddb5b74632b86eee94",
+      "es": "018cd93258003f10e621d173bf187a6a8b67f09d820d5d168d6932e2b87e485d",
+      "fr": "c9362198d068fe123ab0ae44074df076102dfc7c0868e343e9e4703e4e29e62d",
+      "ja": "060056cb9cca96860ad35badd52c8c107e470828faf4438b8c615d11d48f0b18",
+      "ru": "23e792f949a63c0743af69fc1eeb0f4c391adcf6b19bf450b469a55fc04869e4",
+      "sw": "d8f8c9f27d82ed49101fbd78b60b78ccc04f34ebbdb6389fd9e068ec6ab02e35",
+      "te": "3bfce24018ae99f9c95c57124fe9bae442fb7684d11c68f274aae3578e3abe92",
+      "th": "7898c4db7cbe449e3bca0b706fe348f26eacedc34b539d3e4f27c3692f498cf9",
+      "zh": "bd3b8398e6fc96e363ef8aab261121381979f018b4406b8e44bf4acb409e2ea6"
+    },
+    "test": {
+      "bn": "c5340ff01ab669d20fcba2c1a40591fdbc989d74896c8b6a34cd862cf7421b28",
+      "de": "2ef3c00e7962e102a85c5342f613eaf4bc77947ed277185fe1d81264249bebc4",
+      "en": "07f6a6af955aec4cc138f484738af0c7650f75f5bb99a8c8a1bee8e9cdd6ffa4",
+      "es": "1099691f1da5a268cee9cdf13cfc7ad2db57c7a80fa3715a46ff1d7d84be887f",
+      "fr": "56e46a3b97654aa8c2310402eff3723922a4f1ef18005f4c100f163885bbd6a6",
+      "ja": "d08e14049c5beb1bcb4c9e137f187a187d2209b5f46d3e4e4a5e03e943f7cdfb",
+      "ru": "af44b853e9bac50ce6466a137dc6fc323293e3be4497a7c7eb08f27be4c7663b",
+      "sw": "c3cd1e9c22ff46124731bbe9bac4dde3446f6c297237670ab555155782d1f3f2",
+      "te": "7b0f07e57c67fcd572695eaa03778090373fdbce9ab027c3fcd84b8a08a8a281",
+      "th": "1b33c869db676d325656a6cff92f63c0c43f0244057166784ae947f2e514ddcf",
+      "zh": "737fef0dacbd7a62ea351e2556776fdf4d39edd95fc95aef9bfd0166ac665890"
+    }
+  },
+  "formal_eligible": true,
+  "scope": "Prospective course subset only. All known local historical and course_v1 groups are excluded. Unrecorded historical access and model pretraining contamination remain unknown.",
+  "all_past_exposure_known": false,
+  "reviewed_groups": 14,
+  "review_decisions": [
+    [
+      18,
+      false,
+      "Japanese asks for number of eggs rather than dozens, conflicting with the shared label 7."
+    ],
+    [
+      242,
+      true,
+      "Quantities, remaining correspondents, writing rate and requested weekly hours agree across languages."
+    ],
+    [
+      218,
+      true,
+      "Age relationships, current age, future offset and average-age request agree across languages."
+    ],
+    [
+      228,
+      false,
+      "Thai says the mother can place more than half as many pieces, conflicting with the English and shared label."
+    ],
+    [
+      168,
+      true,
+      "Money relation, dollar amount and requested value agree; a name spelling typo is harmless."
+    ],
+    [
+      5,
+      true,
+      "Pair pricing, 16 glasses and total-cost request agree across languages."
+    ],
+    [
+      225,
+      true,
+      "Bus outbound, car return, six days and half-time relation agree across languages."
+    ],
+    [
+      123,
+      true,
+      "Two running rates, durations and total-distance request agree across languages."
+    ],
+    [
+      162,
+      true,
+      "Fixed 20 percent of original price every two months and 36-month horizon agree across languages."
+    ],
+    [
+      28,
+      true,
+      "60-mile total, first stop at 20, second stop 15 before finish and intervening distance agree."
+    ],
+    [
+      3,
+      true,
+      "Three sprints, three sessions per week and 60 meters per sprint agree."
+    ],
+    [
+      196,
+      true,
+      "200 pounds, 40 restaurants, two pounds each and unused amount agree."
+    ],
+    [
+      128,
+      false,
+      "Not used after ten accepted groups; retained as an auditable reviewed prefix entry."
+    ],
+    [
+      96,
+      false,
+      "Not used after ten accepted groups; retained as an auditable reviewed prefix entry."
+    ]
+  ]
+}

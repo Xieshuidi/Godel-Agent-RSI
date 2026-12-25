@@ -1,0 +1,6 @@
+numpy
+tqdm
+pandas
+openai==1.2.0
+backoff
+httpx==0.27.2

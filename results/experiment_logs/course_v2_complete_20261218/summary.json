@@ -1,0 +1,81 @@
+{
+  "validation_calls": 167,
+  "test_calls": 165,
+  "all_calls": 332,
+  "all_known_tokens": 127108,
+  "unknown_usage_requests": 1,
+  "api_cost": null,
+  "selection_performed_on_test": false,
+  "accepted_version": "V000",
+  "validation_protocol_sha256": "e335a3f67580f599828af809a465d51dc5abb0ac5c97d766bea6460ea31d848f",
+  "final_segments": [
+    {
+      "directory": "results\\experiment_logs\\course_v2_final_783ad38e39d1446fa2944fe8c0090645",
+      "scored": 17,
+      "worker_image": "sha256:2903df99600a09babf2c940078dd92ce60e47e504ec659406c37ceb3b5694972",
+      "proxy_image": "sha256:b434aa4ca26a107f155b664a4fa1bacdc0c4c46d97ed438d1d47aab8f25e1470",
+      "files": {
+        "events.jsonl": "f3327e380244746ec98212e3630ab75fefb4fab235a4ca822c83534eaac6d621",
+        "proxy_budget.sqlite": "bed0b999775cdcf3755f7f52515c5ce23d4791c40106acd56495ab53e4b2fd32",
+        "protocol.json": "73c02089d7c32e2ec7db7cc33e6e3359a6a44d97591106d848d956a90118e2ca",
+        "state.json": "98e754005bc9798211d2c0672f83059fe257185aab3385116a64b37c3935865f",
+        "preflight.json": "1cdeb197bd79fa4266d831cbe5de5690b6614a3b9a090c361ad2b598a3e07423",
+        "budget.approved.json": "ac9130434828275134698e7542fd183b68a9a338ec7f3586a654706e65551405"
+      }
+    },
+    {
+      "directory": "results\\experiment_logs\\course_v2_final_chain\\segment_001",
+      "scored": 148,
+      "worker_image": "sha256:2903df99600a09babf2c940078dd92ce60e47e504ec659406c37ceb3b5694972",
+      "proxy_image": "sha256:b434aa4ca26a107f155b664a4fa1bacdc0c4c46d97ed438d1d47aab8f25e1470",
+      "files": {
+        "events.jsonl": "f114ebdd5795359b50d618ade971d3ca58e37ae600f7f4006915b88e16f99930",
+        "proxy_budget.sqlite": "d90d16ea936c66d2b87f78e579dd8640766f4666f3841e37c21531983ec0a445",
+        "protocol.json": "ea227f852a286b6549467cf3d42917d575762d61481fb0b960bf382ecc0f90c3",
+        "state.json": "0cb87b61f0afab118ac222a0af92bc06c579959aeea208461294d16becf11b39",
+        "preflight.json": "91b376e45b124f6e48e8e2694c0f394045e8e5549487bd6c06870685926da2ef",
+        "budget.approved.json": "4f9bde709cdba86430de717246715177435b1dc71e9770f91517103a691eff61",
+        "continuation.json": "ea227f852a286b6549467cf3d42917d575762d61481fb0b960bf382ecc0f90c3"
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "version": "V000",
+      "sha256": "05ce8935b3e97d0867a8ce6d52fce0f088015128658c5e7e1e9ba42c9087c804",
+      "validation_correct": 54,
+      "test_correct": 51,
+      "total": 55,
+      "test_execution_errors": 1,
+      "selected_by_validation": true,
+      "calls": 55,
+      "known_tokens": 11064,
+      "unknown": 1
+    },
+    {
+      "version": "V001",
+      "sha256": "17f4bccd4c06c8208d686ed3ef5c23b8974e3ff89cd0100089385bff802e410a",
+      "validation_correct": 54,
+      "test_correct": 54,
+      "total": 55,
+      "test_execution_errors": 0,
+      "selected_by_validation": false,
+      "calls": 55,
+      "known_tokens": 21260,
+      "unknown": 0
+    },
+    {
+      "version": "V002",
+      "sha256": "8adc71072f3255d3f39dcbd9e4da98f7acc3dd487888360b86e6eae1cd76619b",
+      "validation_correct": 52,
+      "test_correct": 54,
+      "total": 55,
+      "test_execution_errors": 0,
+      "selected_by_validation": false,
+      "calls": 55,
+      "known_tokens": 25853,
+      "unknown": 0
+    }
+  ],
+  "limitations": "See docs/COURSE_V2_AUDIT.md. No capability gain established."
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "label": "Godel Agent",
+    "source": "https://aclanthology.org/2025.acl-long.1354/",
+    "verified_at": "2026-12-17T06:26:40.050730+00:00",
+    "fields": {
+      "citation_title": [
+        "Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement"
+      ],
+      "citation_author": [
+        "Xunjian Yin",
+        "Xinyi Wang",
+        "Liangming Pan",
+        "Li Lin",
+        "Xiaojun Wan",
+        "William Yang Wang"
+      ],
+      "citation_conference_title": [
+        "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+      ],
+      "citation_publication_date": [
+        "2025/7"
+      ],
+      "citation_pdf_url": [
+        "https://aclanthology.org/2025.acl-long.1354.pdf"
+      ],
+      "citation_firstpage": [
+        "27890"
+      ],
+      "citation_lastpage": [
+        "27913"
+      ],
+      "citation_doi": [
+        "10.18653/v1/2025.acl-long.1354"
+      ]
+    },
+    "source_sha256": "07523244a31a580a8a74d78e7b504f590a93864bcf818618eafac228f91b3b37",
+    "verified": true
+  },
+  {
+    "label": "MGSM",
+    "source": "https://arxiv.org/abs/2210.03057",
+    "verified_at": "2026-12-17T06:26:40.051730+00:00",
+    "verified": false,
+    "error_type": "URLError"
+  },
+  {
+    "label": "Darwin Godel Machine",
+    "source": "https://arxiv.org/abs/2505.22954",
+    "verified_at": "2026-12-17T06:26:40.051730+00:00",
+    "verified": false,
+    "error_type": "URLError"
+  },
+  {
+    "label": "STOP",
+    "source": "https://arxiv.org/abs/2310.02304",
+    "verified_at": "2026-12-17T06:26:40.051730+00:00",
+    "verified": false,
+    "error_type": "URLError"
+  },
+  {
+    "label": "Promptbreeder",
+    "source": "https://arxiv.org/abs/2309.16797",
+    "verified_at": "2026-12-17T06:26:43.657750+00:00",
+    "verified": false,
+    "error_type": "URLError"
+  },
+  {
+    "label": "Reflexion",
+    "source": "https://arxiv.org/abs/2303.11366",
+    "verified_at": "2026-12-17T06:26:44.417159+00:00",
+    "verified": false,
+    "error_type": "URLError"
+  },
+  {
+    "label": "TextGrad",
+    "source": "https://arxiv.org/abs/2406.07496",
+    "verified_at": "2026-12-17T06:26:44.424008+00:00",
+    "verified": false,
+    "error_type": "URLError"
+  },
+  {
+    "label": "ADAS",
+    "source": "https://arxiv.org/abs/2408.08435",
+    "verified_at": "2026-12-17T06:26:44.424008+00:00",
+    "verified": false,
+    "error_type": "URLError"
+  }
+]

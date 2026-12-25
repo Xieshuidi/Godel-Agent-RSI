@@ -1,0 +1,52 @@
+{
+  "study_id": "course_v2",
+  "status": "draft_not_runnable",
+  "split_seed": 20261219,
+  "groups_per_split": 5,
+  "rsi_attempts": 2,
+  "model": "gpt-6.2-sol",
+  "provenance_sha256": {
+    "legacy_manifest": "98c3ce022d35a132c71a12baf82c7f2a2981a0c42a181f2d4e149308aa520982",
+    "v1_manifest": "eb2b341f70131cdcfcb62707fde10970f6f78868885cf948b0704874b163f78c",
+    "v1_review": "b5a97a353d80ae40c72e5e15779102ad4492d0e83165b5b81a7535ff823d4257",
+    "initial_solver": "05ce8935b3e97d0867a8ce6d52fce0f088015128658c5e7e1e9ba42c9087c804",
+    "vote20_reference": "6b82e78e5fffc1638f052dc2f10f8ff7699f266cb44e11bc265693e0fc45a483"
+  },
+  "common_limits": {
+    "max_concurrent_requests": 1,
+    "request_timeout_seconds": 60,
+    "max_retries": 0,
+    "solver_output_tokens": 2048
+  },
+  "allocations": {
+    "validation_rsi": {
+      "max_api_calls": 167,
+      "max_total_tokens": 160000,
+      "max_output_tokens": 4096,
+      "sample_timeout_seconds": 90,
+      "max_round_seconds": 2400,
+      "max_experiment_seconds": 7200
+    },
+    "final_main": {
+      "max_api_calls": 110,
+      "max_total_tokens": 120000,
+      "max_output_tokens": 2048,
+      "sample_timeout_seconds": 90,
+      "max_experiment_seconds": 7200
+    },
+    "vote20_validation_pilot": {
+      "max_api_calls": 220,
+      "max_total_tokens": 180000,
+      "max_output_tokens": 2048,
+      "sample_timeout_seconds": 1350,
+      "max_experiment_seconds": 5400
+    },
+    "vote20_final_reference": {
+      "max_api_calls": 1100,
+      "max_total_tokens": 700000,
+      "max_output_tokens": 2048,
+      "sample_timeout_seconds": 1350,
+      "max_experiment_seconds": 14400
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "study_id": "course_v1",
+  "dataset": "MGSM course research subset",
+  "index_base": 0,
+  "random_seed": 20261218,
+  "languages": [
+    "bn",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ru",
+    "sw",
+    "te",
+    "th",
+    "zh"
+  ],
+  "validation_ids": [
+    99,
+    140,
+    154,
+    60,
+    203
+  ],
+  "test_ids": [
+    157,
+    25,
+    79,
+    10,
+    31
+  ],
+  "excluded_prior_groups": [
+    1,
+    15,
+    40,
+    43,
+    49,
+    51,
+    58,
+    69,
+    80,
+    94,
+    116,
+    139,
+    165,
+    169,
+    178,
+    186,
+    210,
+    211,
+    249
+  ],
+  "review_protocol_sha256": "186b96f07fe69a8d5de50d408c8ea7ed715880c4083a5185c2c4f92fa63a8511",
+  "review_sha256": "b5a97a353d80ae40c72e5e15779102ad4492d0e83165b5b81a7535ff823d4257",
+  "parent_manifest_sha256": "98c3ce022d35a132c71a12baf82c7f2a2981a0c42a181f2d4e149308aa520982",
+  "alignment": {
+    "verified": true,
+    "repository": "google-research/url-nlp",
+    "commit": "452a21ad3dae5668c06ceeac21ff073e1e40f9be",
+    "path": "mgsm/mgsm_{language}.tsv",
+    "method": "All local question/answer rows equal pinned official language files in order"
+  },
+  "files": {
+    "source": {
+      "bn": "cb9142402f6ded66612108c4dcbd5916469e22c79bca2226c50ea4dd7b6b3cfc",
+      "de": "8b332a6fd3e4727027c9ed042c27ea5ce9e0ad2fa31c1d133e4f4388e8947cd7",
+      "en": "49ce6077521f7e39efcd78f5ec607af1dd81935d97e873302c25f9e80dee3c11",
+      "es": "ae5044478312b1f9200607b854bdddfc88f0f351389259347ffc4c550a4e2c77",
+      "fr": "385e1743719a537a9ca2247c8f74dbe34e67a1ff550cad65603af6cb03f23243",
+      "ja": "f102bb9601f15f68729a4e9561e38d8a4a17f0afd405af762b4d769c8e3ee21e",
+      "ru": "fcac7fa24283f382bf57175e33f092086b69e9019830aea0bbebb8afb65a6b5a",
+      "sw": "20eb526fe31b34999567021e74ee8e1b7030d0902e36cd32c8af0d8a1f0a5cb1",
+      "te": "48254ec34ef95815e875e6c4f95329919de7edeb17083ae47df44d20706ffd96",
+      "th": "0d072bddf9507950a3b3355ce6c17839d497dbb30a2c1df3b97a6b5baa128bab",
+      "zh": "b8ae52ff1bf8a286979b710749a56293d08ec663372f3ef772ce97e851b11aa7"
+    },
+    "validation": {
+      "bn": "cf4354bed43957b827aa6f4e68da1d5f361475c2a15802718ddf0ac901baf996",
+      "de": "496ebead62e86ade60b73f5ffea550f875e563f5a772d9745c5492851e894c74",
+      "en": "1e13a1f074ec606bb78c95ce7135eaa44f65e9b5bb4a8bd1d6e48864f2009fbc",
+      "es": "9921496e052f36eab28182cc5b2240af0a1d83805017326f6b8bfd6a304928aa",
+      "fr": "3364d824fc5ca6e12effbb366a1d31f8da4ffebf02aba2dac52fb4fc88fb2908",
+      "ja": "c208798052b4c7f31605d759ea0d215173533f3193b703b7dd33ce9063da0c61",
+      "ru": "e7e90e0c49849d009674904a167c2fe8429ebc3e2f74c09d0d1396187b5c83bd",
+      "sw": "ebaf7e2f67111172fa3b89775b8954d593a42fffc5f7cf728b600ad65a58f2c9",
+      "te": "0c67a87dfb01adb403dc472d4eea7311805d8f29cc4a43f9cd7e46943065a43b",
+      "th": "7e2771edfd627f556658e1d574878ad36c9edd1370bea4e3de924ed6a4875eed",
+      "zh": "9d37baa925c497822c6799a3377ea4a2262f800f006bbbe10780e1bea34009d8"
+    },
+    "test": {
+      "bn": "9cf3e99244fb1eaa5743bb63224ac9e3c9fe5520fe0af173dde6d46b5dd2635c",
+      "de": "aa0789b99cd0773e5cae162c0f79c1a0010c448cf3c956bd4a63ce77842eb5cf",
+      "en": "bd70af890de65821092f49d2d1eb3064b3f1142fa4bd97da05ce722f3cb3b538",
+      "es": "97596a2cb8c38e228b733d4ba3161d899b505add8c8b9df20cb8f89ff3977d18",
+      "fr": "210abd580360235e9cb9aba4f97227a30c395c120def94f0225bd6cc966b7cbc",
+      "ja": "3578f9f665bb083337cad887e7b96c301ae41921bd5be240a94b6b31e307f95b",
+      "ru": "471f908b3fbcb27b230f6cbebe309340370df5dba72abc4f61c14bfe0160b8f0",
+      "sw": "289871567bf71dcbf0d4df16153bb4b5e0284c129c17ee341d99e5e6bf639b71",
+      "te": "908bc232515a41ec9c07e36844a0f6d427bc004e2016231413031db4bc91019c",
+      "th": "29f66b6d846c5d0ff151e0759281f5498638c8dfafe675681c2796ca12acdd4a",
+      "zh": "bc487bfe52175be76aeb7823217c6c3868280b4c516cfb22bda57875206255a5"
+    }
+  },
+  "formal_eligible": true,
+  "scope": "Prospective course subset only. All known exposures excluded. Unrecorded historical access and pretraining contamination unknown.",
+  "all_past_exposure_known": false,
+  "reviewed_groups": 26
+}
